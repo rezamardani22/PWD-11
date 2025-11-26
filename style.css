@@ -1,0 +1,40 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+    padding: 15px;
+}
+
+
+p {
+    color: red;
+    background-color: yellow;
+    border: 1px solid #a9a9a9;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+    background-color: #1d4ed8;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+
+a:hover {
+    color: yellow;
+    background-color: #1e3a8a;
+}
+
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
